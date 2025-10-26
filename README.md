@@ -70,3 +70,7 @@ if ($result && $result->num_rows > 0) {
 }
 $conn->close();
 ?>
+
+```
+
+Linkedin Link: https://www.linkedin.com/posts/md-faizan-bb9998234_aws-cloudcomputing-devops-activity-7388241444567707648--t-c?utm_source=share&utm_medium=member_desktop&rcm=ACoAADqFwb0B3mY-3tfXzS8MUobP_65azcolSNo
